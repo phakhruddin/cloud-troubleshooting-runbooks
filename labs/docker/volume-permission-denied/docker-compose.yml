@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    volumes:
+      - ./data:/data
+    command: ["/bin/sh", "-c", "echo test >/data/out.txt && sleep 3600"]

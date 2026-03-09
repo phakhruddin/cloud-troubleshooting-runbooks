@@ -1,0 +1,30 @@
+- name: area/linux
+  color: "0e8a16"
+  description: Linux runbooks and labs
+- name: area/docker
+  color: "1d76db"
+  description: Docker runbooks and labs
+- name: area/k8s
+  color: "0052cc"
+  description: Kubernetes runbooks and labs
+- name: area/cloud
+  color: "5319e7"
+  description: Cloud-centric runbooks and labs
+- name: severity/critical
+  color: "b60205"
+  description: Critical impact
+- name: severity/high
+  color: "d93f0b"
+  description: High impact
+- name: severity/medium
+  color: "fbca04"
+  description: Medium impact
+- name: severity/low
+  color: "0e8a16"
+  description: Low impact
+- name: good-first-issue
+  color: "7057ff"
+  description: Good for new contributors
+- name: runbook
+  color: "c2e0c6"
+  description: Runbook content request or change

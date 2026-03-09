@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: bad-env
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: bad-env
+  template:
+    metadata:
+      labels:
+        app: bad-env
+    spec:
+      containers:
+        - name: app
+          image: busybox:1.36
+          command: ["/bin/sh", "-c"]
+          args:
+            - |
+              test -n "$REQUIRED_TOKEN" || { echo "missing REQUIRED_TOKEN"; exit 1; }
+              sleep 3600

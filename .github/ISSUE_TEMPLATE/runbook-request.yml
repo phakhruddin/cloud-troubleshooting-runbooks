@@ -1,0 +1,22 @@
+name: Runbook request
+about: Request a new troubleshooting runbook
+labels: [enhancement, runbook]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Area
+      description: linux, docker, kubernetes, or cloud
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Scenario
+      description: Describe the production issue pattern.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
